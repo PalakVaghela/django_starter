@@ -1,0 +1,21 @@
+# Sensitive information
+.env
+
+# Environments
+venv/
+env/
+
+# Databases
+*.sqlite3
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Media and Static
+media/
+staticfiles/
+
+# IDEs
+.vscode/
+.idea/

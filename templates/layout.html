@@ -1,0 +1,19 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>
+        {% block title %}
+        default block
+        {% endblock  %}
+    </title>
+</head>
+<body>
+    {% block content %}
+    <h1>default content</h1>
+    {% endblock  %}
+</body>
+</html>
+{% comment %} we can use this default template everywhere we just have to pass values for block. if value exist in file then it will use it otherwise use this default value{% endcomment %}
