@@ -1,3 +1,4 @@
+from django.urls import include, path
 """
 URL configuration for test_project project.
 
@@ -20,5 +21,6 @@ from django.urls import path, include
 urlpatterns = [
     path('admin/', admin.site.urls),
     path('test/', include('test_app.urls')),
+    path("__reload__/", include("django_browser_reload.urls")),
 ]
 # here we have passef the control to the test_app. so any req with go to /test go to test_app
