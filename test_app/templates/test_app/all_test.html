@@ -1,4 +1,5 @@
-{% load static %}
+{% extends "layout.html" %}
+{% comment %} {% load static %}
 {% load static tailwind_tags %}
 <!DOCTYPE html>
 <html lang="en">
@@ -11,4 +12,25 @@
 <body>
     <h1 class="bg-amber-300 text-3xl"> This is all_test . html </h1>
 </body>
-</html>
+</html> {% endcomment %}
+
+
+{% block title %}
+Title of all_test . html
+{% endblock  %}
+
+{% block content %}
+
+    {% for  dt in data_of_model%}
+    <div>
+        <img src={{dt.image.url}} alt=""/>
+        <h3>{{dt.name}}</h3>
+        {% comment %} using this we can pass id of current block and on click of button if we give template we can redirect to page of that product {% endcomment %}
+        <a href={{dt.id}}> 
+            <button type="button" class="bg-amber-400 w-1 h-1.5 text-amber-700">
+                {{dt.name}}
+            </button>
+        </a>
+    </div>
+    {% endfor %}
+{% endblock  %}
